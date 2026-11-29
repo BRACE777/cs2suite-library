@@ -1,6 +1,6 @@
 {
  "format": "cs2suite-library-index",
- "updated": 1795945949,
+ "updated": 1795953169,
  "ranks": {
   "mouz": 1,
   "vitality": 2,
@@ -358,6 +358,158 @@
   "exodia": 376
  },
  "demos": [
+  {
+   "stem": "g2-vs-1win-m2-inferno",
+   "teams": [
+    "g2",
+    "1win"
+   ],
+   "map": "inferno",
+   "date": 1795946781,
+   "rank": 11,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "g2-vs-1win-m2-inferno.v2.cs2lib",
+     "size": 1949660,
+     "sha256": "ed47a547ac520125a42d364ea3a830dcadb71f4dfc09f8777b35dbe0e8b3b8dd",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "g2-vs-1win-m2-inferno.v2.cs2nades",
+     "size": 343242,
+     "sha256": "0d47688ac882856c3f4e57c4889c0684a0152e8db434d2a80d634eae865423c2",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "g2-vs-1win-m2-inferno.v2.cs2stats",
+     "size": 835,
+     "sha256": "f2396396e90a5c79b96f39a198279b9467f60cf3581929caea3737efa8ae769d",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "g2-vs-1win-m2-inferno.v2.cs2econ",
+     "size": 923,
+     "sha256": "c347bbcde7a95b18370f9ca10e08c602cdd5876969d9bd3f33bf9be15e6e7413",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "eternal-fire-vs-lynn-vision-m1-ancient",
+   "teams": [
+    "eternal-fire",
+    "lynn-vision"
+   ],
+   "map": "ancient",
+   "date": 1795945984,
+   "rank": 22,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "eternal-fire-vs-lynn-vision-m1-ancient.v2.cs2lib",
+     "size": 1202587,
+     "sha256": "c10f85a3334468155d5d40e46f94e629b42258a87a86c1994c13562fb02c971e",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "eternal-fire-vs-lynn-vision-m1-ancient.v2.cs2nades",
+     "size": 215849,
+     "sha256": "512ce2feb2fcb696ee4fbc51d012e7bfab7607f7d5b9590e03823ea06ea33bfa",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "eternal-fire-vs-lynn-vision-m1-ancient.v2.cs2stats",
+     "size": 678,
+     "sha256": "0180106e8cf75abae12bbf276af27dfce2ca9799540349f8637aece33ccc4dac",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "eternal-fire-vs-lynn-vision-m1-ancient.v2.cs2econ",
+     "size": 747,
+     "sha256": "e49ef1ff38ee8714b2935a921389b26c7d32faec956cd5dec787223a4e4ad9be",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "eternal-fire-vs-lynn-vision-m2-dust2",
+   "teams": [
+    "eternal-fire",
+    "lynn-vision"
+   ],
+   "map": "dust2",
+   "date": 1795945978,
+   "rank": 22,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "eternal-fire-vs-lynn-vision-m2-dust2.v2.cs2lib",
+     "size": 1121357,
+     "sha256": "274477c6995f990a40e24bbd8876f283ff3d5819d9a23f7b722fab7941a16979",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "eternal-fire-vs-lynn-vision-m2-dust2.v2.cs2nades",
+     "size": 199678,
+     "sha256": "dc5568022f63adf5ab7454c1bc6ad10026d663abecd5db1c6916a260f67bf42e",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "eternal-fire-vs-lynn-vision-m2-dust2.v2.cs2stats",
+     "size": 673,
+     "sha256": "ff79f0ea6b0d2cadb0578fd7c48cd49fe73089f9fcc8e9c37fcf293f0fa97df9",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "eternal-fire-vs-lynn-vision-m2-dust2.v2.cs2econ",
+     "size": 707,
+     "sha256": "370303546c75caf4d937c46922fdfd7a429f833d71df58661e1822f4dfa152fb",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "g2-vs-1win-m1-dust2",
+   "teams": [
+    "g2",
+    "1win"
+   ],
+   "map": "dust2",
+   "date": 1795944974,
+   "rank": 11,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "g2-vs-1win-m1-dust2.v2.cs2lib",
+     "size": 1571956,
+     "sha256": "a23f9e3e333b093291c6e008ae837d48533c62f8a4855aa66fa34eb8e36a07c5",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "g2-vs-1win-m1-dust2.v2.cs2nades",
+     "size": 265574,
+     "sha256": "6bb7261548b62d96d82313a4c393f0a9ec074304a16e2d7995922c07d11c2b15",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "g2-vs-1win-m1-dust2.v2.cs2stats",
+     "size": 741,
+     "sha256": "22503c14c94f956b1075fe274890db24b772862ad6a4423262a8c78c0d972289",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "g2-vs-1win-m1-dust2.v2.cs2econ",
+     "size": 800,
+     "sha256": "853622d6c7c435a2ddee0cbbc9976f2084f4f4535f4f73f2215292f91a56d33c",
+     "rel": "library-4"
+    }
+   }
+  },
   {
    "stem": "the-mongolz-vs-flyquest-inferno",
    "teams": [
