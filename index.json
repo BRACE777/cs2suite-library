@@ -1,6 +1,6 @@
 {
  "format": "cs2suite-library-index",
- "updated": 1795938435,
+ "updated": 1795945949,
  "ranks": {
   "mouz": 1,
   "vitality": 2,
@@ -358,6 +358,158 @@
   "exodia": 376
  },
  "demos": [
+  {
+   "stem": "the-mongolz-vs-flyquest-inferno",
+   "teams": [
+    "the-mongolz",
+    "flyquest"
+   ],
+   "map": "inferno",
+   "date": 1795939437,
+   "rank": 17,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "the-mongolz-vs-flyquest-inferno.v2.cs2lib",
+     "size": 1637936,
+     "sha256": "b886877ba0198fda29fa97c4ffbe618d3df8de3c30dfa02386b7fbbf7fbe4466",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "the-mongolz-vs-flyquest-inferno.v2.cs2nades",
+     "size": 284244,
+     "sha256": "4cc4a0e07a866bfa98c33d566e3fb49601fc941c76eba21e198adf52fa83df5a",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "the-mongolz-vs-flyquest-inferno.v2.cs2stats",
+     "size": 845,
+     "sha256": "ba7edadb8131cd1d4f34f981ed8e07036d880f687a85627413ed1cf3bd2cdf58",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "the-mongolz-vs-flyquest-inferno.v2.cs2econ",
+     "size": 894,
+     "sha256": "72e086c437f4ceaaf564e26a2cfb47d1fae50e2a76d5cb92095f92dbd219a1c4",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "natus-vincere-vs-liquid-mirage",
+   "teams": [
+    "natus-vincere",
+    "liquid"
+   ],
+   "map": "mirage",
+   "date": 1795938453,
+   "rank": 13,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "natus-vincere-vs-liquid-mirage.v2.cs2lib",
+     "size": 1012524,
+     "sha256": "5afbeb53dba514dc9daf727cd13ec9d62f0c02c3ad72d582f7f44646b45b7fd1",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "natus-vincere-vs-liquid-mirage.v2.cs2nades",
+     "size": 171461,
+     "sha256": "0d434d1626afe3084c0d42a755012e85517808f57ca5070b85bcf792f3282161",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "natus-vincere-vs-liquid-mirage.v2.cs2stats",
+     "size": 667,
+     "sha256": "ec25fd54ff8137b3123c26b62cdb8c6c49ff23318115398e1a3e1823bd2225ab",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "natus-vincere-vs-liquid-mirage.v2.cs2econ",
+     "size": 701,
+     "sha256": "18fc12a23a9f5c3b02ddc90fbefa90388fc8f9099b76dd588d70f012c8a13da3",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "ninjas-in-pyjamas-vs-mibr-nuke",
+   "teams": [
+    "ninjas-in-pyjamas",
+    "mibr"
+   ],
+   "map": "nuke",
+   "date": 1795935646,
+   "rank": 15,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "ninjas-in-pyjamas-vs-mibr-nuke.v2.cs2lib",
+     "size": 1677677,
+     "sha256": "0d5dc9697e50ebeb61451e550196d8a18d0a970ff75e29e4945102f3f6c716ae",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "ninjas-in-pyjamas-vs-mibr-nuke.v2.cs2nades",
+     "size": 283481,
+     "sha256": "be4fc91cc7fd5418946b2f03043d727ae7f976b3c0edc68d02e07bc36fa25f16",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "ninjas-in-pyjamas-vs-mibr-nuke.v2.cs2stats",
+     "size": 876,
+     "sha256": "5d806482c487d6b232def69251fae9577a0b82e5116b2f0830a71cd70fcdcd59",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "ninjas-in-pyjamas-vs-mibr-nuke.v2.cs2econ",
+     "size": 951,
+     "sha256": "3b27bfd34823379a4fc10f5ef3604868fdb62c3db95279e1f5eb9030f2478b92",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "100-thieves-vs-nemiga-nuke",
+   "teams": [
+    "100-thieves",
+    "nemiga"
+   ],
+   "map": "nuke",
+   "date": 1795935646,
+   "rank": 10,
+   "event": "pgl-major-singapore-2026-stage-2",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "100-thieves-vs-nemiga-nuke.v2.cs2lib",
+     "size": 1734291,
+     "sha256": "95eab7b1197f42ae5a3c0c7569b824c17b8be9ec4b04cabeb0ede8eddf0f20a8",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "100-thieves-vs-nemiga-nuke.v2.cs2nades",
+     "size": 303043,
+     "sha256": "a0d7c6a62949a1aea6301808b5399a8dfc1196768959a17e0db6d792bea368ed",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "100-thieves-vs-nemiga-nuke.v2.cs2stats",
+     "size": 880,
+     "sha256": "554d116ad37c1dcf5287af5d111b0ef4bb0aec03d93e273022c94895d6535879",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "100-thieves-vs-nemiga-nuke.v2.cs2econ",
+     "size": 981,
+     "sha256": "d6b9f131e8d5e7918a343c8a06820fd93abc1b192f910fe8dc17873f93bbe81c",
+     "rel": "library-4"
+    }
+   }
+  },
   {
    "stem": "flyquest-vs-parivision-inferno",
    "teams": [
