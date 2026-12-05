@@ -1,6 +1,6 @@
 {
  "format": "cs2suite-library-index",
- "updated": 1796469746,
+ "updated": 1796476816,
  "ranks": {
   "mouz": 1,
   "vitality": 2,
@@ -473,6 +473,576 @@
    }
   },
   {
+   "stem": "furia-vs-natus-vincere-m1-ancient__pgl-major-singapore-2026",
+   "teams": [
+    "furia",
+    "natus-vincere"
+   ],
+   "map": "ancient",
+   "date": 1796307856,
+   "rank": 3,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "furia-vs-natus-vincere-m1-ancient__pgl-major-singapore-2026.v2.cs2lib",
+     "size": 1913766,
+     "sha256": "959faa7c95c341107955ba65c6058fa1e145e8ab43c2f71c3e48ef111b99714c",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "furia-vs-natus-vincere-m1-ancient__pgl-major-singapore-2026.v2.cs2nades",
+     "size": 336348,
+     "sha256": "039a35c92a64ebc413d28fe0dc1fc8bbfe515ff1efbbf32d562eb2546c51ea33",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "furia-vs-natus-vincere-m1-ancient__pgl-major-singapore-2026.v2.cs2stats",
+     "size": 924,
+     "sha256": "e63e7081ec7006c23415c44909783fce268c6f46799cd2b4a2175ee082cb3d54",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "furia-vs-natus-vincere-m1-ancient__pgl-major-singapore-2026.v2.cs2econ",
+     "size": 1022,
+     "sha256": "e1be4f923d3f65ae32cbe4b9bda37165d137b2c22f56187d78a104ac665d75b6",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "furia-vs-natus-vincere-m3-mirage",
+   "teams": [
+    "furia",
+    "natus-vincere"
+   ],
+   "map": "mirage",
+   "date": 1796307715,
+   "rank": 3,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "furia-vs-natus-vincere-m3-mirage.v2.cs2lib",
+     "size": 1176337,
+     "sha256": "f2202a5f5ce03ec6d47e3d87762a222ad1d1eb6a44f601dfb99b61cb0aba9106",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "furia-vs-natus-vincere-m3-mirage.v2.cs2nades",
+     "size": 203370,
+     "sha256": "e66ba9985988cf9a5d9ad0dcfbcaded96a88f35fb3bc86631149487bfc1e9afe",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "furia-vs-natus-vincere-m3-mirage.v2.cs2stats",
+     "size": 673,
+     "sha256": "cb9e9232b20b48df95b06c95d265bcbd074fa0edba65d435dfe8eb313d93ecd4",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "furia-vs-natus-vincere-m3-mirage.v2.cs2econ",
+     "size": 700,
+     "sha256": "888a82bce67d425c9b0b3fd2b69fae474e352cbe14e93efe16cc7a50b2433265",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "furia-vs-natus-vincere-m2-inferno__pgl-major-singapore-2026",
+   "teams": [
+    "furia",
+    "natus-vincere"
+   ],
+   "map": "inferno",
+   "date": 1796307713,
+   "rank": 3,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "furia-vs-natus-vincere-m2-inferno__pgl-major-singapore-2026.v2.cs2lib",
+     "size": 1908448,
+     "sha256": "3d83f5a737d0deb0afcc8de8fc9dfaf7172100289f721df29a4bf735fb496795",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "furia-vs-natus-vincere-m2-inferno__pgl-major-singapore-2026.v2.cs2nades",
+     "size": 322130,
+     "sha256": "67d4c5aef7c7a96d20f22ba28bf2f2ebd03e4da7e9ee664b887a4385c8327e2c",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "furia-vs-natus-vincere-m2-inferno__pgl-major-singapore-2026.v2.cs2stats",
+     "size": 895,
+     "sha256": "57b8d512c05de4098e594380fbe9efe3820aed489df16452ab610d1f613a95d5",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "furia-vs-natus-vincere-m2-inferno__pgl-major-singapore-2026.v2.cs2econ",
+     "size": 962,
+     "sha256": "a04e03367a513a82ae2153c1c116ed52959d3779df77c8330f0547b8d2b6572a",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "falcons-vs-1win-m1-mirage",
+   "teams": [
+    "falcons",
+    "1win"
+   ],
+   "map": "mirage",
+   "date": 1796295947,
+   "rank": 7,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "falcons-vs-1win-m1-mirage.v2.cs2lib",
+     "size": 2012777,
+     "sha256": "af6d8d0855dcae494caecdf97324882f4eb66282e9fd0da94efa4f5d238ca891",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "falcons-vs-1win-m1-mirage.v2.cs2nades",
+     "size": 352672,
+     "sha256": "b69a224bf073767404cbd6273707c8324201de8e2b016ddf388ad54c52c28bc0",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "falcons-vs-1win-m1-mirage.v2.cs2stats",
+     "size": 853,
+     "sha256": "0e633cb7ee20aae0020ea7d854d959ae9ec3dceb75b7266b30e2d1ee0538784a",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "falcons-vs-1win-m1-mirage.v2.cs2econ",
+     "size": 997,
+     "sha256": "0816f546e81e9d2b00152bc29bf8326b9b55cb77b6f472d8168c546faf4d7706",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "falcons-vs-1win-m2-anubis",
+   "teams": [
+    "falcons",
+    "1win"
+   ],
+   "map": "anubis",
+   "date": 1796295928,
+   "rank": 7,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "falcons-vs-1win-m2-anubis.v2.cs2lib",
+     "size": 2565888,
+     "sha256": "5f0627be9d314a16440aff53fdc8a0aec1773b3ebb916350a3bed4dd6b09e012",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "falcons-vs-1win-m2-anubis.v2.cs2nades",
+     "size": 448876,
+     "sha256": "7b55d2e3069aee6b1df9edbdd1844315df8db84044872aa11a5edbf885c4a347",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "falcons-vs-1win-m2-anubis.v2.cs2stats",
+     "size": 1022,
+     "sha256": "ed7f3d87b648ac0078090eb42d4480225546fe11dea8e01e5903c28caee10350",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "falcons-vs-1win-m2-anubis.v2.cs2econ",
+     "size": 1165,
+     "sha256": "cd623bfce759c0756480b82caf08723c1998c7e41311d33ae7fcc54f433e0ba0",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "betboom-vs-legacy-m3-ancient",
+   "teams": [
+    "betboom",
+    "legacy"
+   ],
+   "map": "ancient",
+   "date": 1796293768,
+   "rank": 6,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "betboom-vs-legacy-m3-ancient.v2.cs2lib",
+     "size": 1807183,
+     "sha256": "614758069cc257b67397e393c99bf761436e34990291db9e9c6af64dcb812201",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "betboom-vs-legacy-m3-ancient.v2.cs2nades",
+     "size": 318785,
+     "sha256": "972232032d34ec59702c022dbeb0235b202bc0362c983bed925da1eb339d3f6a",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "betboom-vs-legacy-m3-ancient.v2.cs2stats",
+     "size": 860,
+     "sha256": "3deafc1f8c8c8cb0a645dcbd6474a53ade37eca3882f1bb62cd38727067ceeeb",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "betboom-vs-legacy-m3-ancient.v2.cs2econ",
+     "size": 967,
+     "sha256": "ce8ab3a97d3ed3c67db9920d0297afe24eec3094acdefba8e003ca7ba800ee2f",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "betboom-vs-legacy-m2-nuke",
+   "teams": [
+    "betboom",
+    "legacy"
+   ],
+   "map": "nuke",
+   "date": 1796291939,
+   "rank": 6,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "betboom-vs-legacy-m2-nuke.v2.cs2lib",
+     "size": 1509067,
+     "sha256": "560ad21ef3eea5b4260e9d66194361563a196ebf5785b23a9b27898279ce7aee",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "betboom-vs-legacy-m2-nuke.v2.cs2nades",
+     "size": 257598,
+     "sha256": "5ab10e62db86fd2e405180f087605441c003d97559e70b2c29f49c29c617be1e",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "betboom-vs-legacy-m2-nuke.v2.cs2stats",
+     "size": 804,
+     "sha256": "b7b24ba0bddf4e3b408701e583fc660f3ec714c892c35dd1274da7022d518968",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "betboom-vs-legacy-m2-nuke.v2.cs2econ",
+     "size": 923,
+     "sha256": "4c4f2421d035d10f7d0ccfdb0f997931bfd323f065558b61a1953b6e5863f089",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "betboom-vs-legacy-m1-cache",
+   "teams": [
+    "betboom",
+    "legacy"
+   ],
+   "map": "cache",
+   "date": 1796291937,
+   "rank": 6,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "betboom-vs-legacy-m1-cache.v2.cs2lib",
+     "size": 1580540,
+     "sha256": "540ff61c98c5633618808c659829e13468a9d4bcb8553836a569f93d8943c716",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "betboom-vs-legacy-m1-cache.v2.cs2nades",
+     "size": 280374,
+     "sha256": "78a69be6779f0cbabee14ba44a25d2e1ae3cae8a820b03760b4bf544cb103c52",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "betboom-vs-legacy-m1-cache.v2.cs2stats",
+     "size": 871,
+     "sha256": "8436553f325b2b66f9a052ae50c1d5aef03eee2737900169ef5f080d2f6fb142",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "betboom-vs-legacy-m1-cache.v2.cs2econ",
+     "size": 965,
+     "sha256": "4a4987daf4fcd02a0a40df3392250c34c38988493bb3675ed9235bd9cdba77c4",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "fut-vs-g2-m1-dust2",
+   "teams": [
+    "fut",
+    "g2"
+   ],
+   "map": "dust2",
+   "date": 1796285689,
+   "rank": 8,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "fut-vs-g2-m1-dust2.v2.cs2lib",
+     "size": 1274704,
+     "sha256": "2b2686ba969f56eecf61ae9ab06aec384c4ee17798ad8fa5346fa8113eba33b1",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "fut-vs-g2-m1-dust2.v2.cs2nades",
+     "size": 217503,
+     "sha256": "83922ea64585725b4e78f5742d0fc0bd8e392a94e31ee4685ab4352784291605",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "fut-vs-g2-m1-dust2.v2.cs2stats",
+     "size": 698,
+     "sha256": "87ea009965b88f1a55955b60d6322cb9bb9dc3f7544dab2dbb56c81093a75e53",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "fut-vs-g2-m1-dust2.v2.cs2econ",
+     "size": 781,
+     "sha256": "2efd5621cfb15e181596b1f8d10850043334855addd4632a02aaee4ab9f11555",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "fut-vs-g2-m2-mirage",
+   "teams": [
+    "fut",
+    "g2"
+   ],
+   "map": "mirage",
+   "date": 1796285672,
+   "rank": 8,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "fut-vs-g2-m2-mirage.v2.cs2lib",
+     "size": 1346248,
+     "sha256": "04c140393ecab6830c387296051c2e21366410b9fa634bf4d41a89b1160d4269",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "fut-vs-g2-m2-mirage.v2.cs2nades",
+     "size": 234423,
+     "sha256": "159e97c124e90625811f2861bd4ef7ae56fc9174443689918c4c3df4f209fd73",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "fut-vs-g2-m2-mirage.v2.cs2stats",
+     "size": 743,
+     "sha256": "5833d06ca9bf883a2a18a2fe01c93bd2df88af7efe2a90ea898c044d6d0094b0",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "fut-vs-g2-m2-mirage.v2.cs2econ",
+     "size": 812,
+     "sha256": "694cd164b872d154a7c7dea94d2b6c91856d19e5e890ab4155a71e8143d1591c",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "mouz-vs-100-thieves-m1-dust2",
+   "teams": [
+    "mouz",
+    "100-thieves"
+   ],
+   "map": "dust2",
+   "date": 1796280819,
+   "rank": 1,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "mouz-vs-100-thieves-m1-dust2.v2.cs2lib",
+     "size": 1678262,
+     "sha256": "b47cf7654dfa59c5d11cd92935ffa219c68ca3a6e1cc152ca11a08ad8fb67021",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "mouz-vs-100-thieves-m1-dust2.v2.cs2nades",
+     "size": 278954,
+     "sha256": "a327589e881b5629038aac6a7e01d528215a1b7d0ce6a60da8b3e57af6b8dfa9",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "mouz-vs-100-thieves-m1-dust2.v2.cs2stats",
+     "size": 808,
+     "sha256": "b486ea727ec47dbe2a4dfc2698456c787ef7f39330ecce52d9129a0b38748c9d",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "mouz-vs-100-thieves-m1-dust2.v2.cs2econ",
+     "size": 890,
+     "sha256": "55237b7c938684a663740979a6cac7c1525ef23ba38b0f6b45c4eb0d31dc9bc3",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "mouz-vs-100-thieves-m2-mirage",
+   "teams": [
+    "mouz",
+    "100-thieves"
+   ],
+   "map": "mirage",
+   "date": 1796280809,
+   "rank": 1,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "mouz-vs-100-thieves-m2-mirage.v2.cs2lib",
+     "size": 1351982,
+     "sha256": "cabd0d364abf761dd55ebb672cab9ed6e5e8d5d4adfd3299b9719ee1ca3c184f",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "mouz-vs-100-thieves-m2-mirage.v2.cs2nades",
+     "size": 234510,
+     "sha256": "0488acbe31b08cddaa19a00060c41812dd7162751cc3f765a9774a27171eddb8",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "mouz-vs-100-thieves-m2-mirage.v2.cs2stats",
+     "size": 740,
+     "sha256": "2dd4d9f44d8b62ee0acb8047a644267d2951d51099e7312ed0046fa41a601f5f",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "mouz-vs-100-thieves-m2-mirage.v2.cs2econ",
+     "size": 790,
+     "sha256": "5e41c50fb50764402b002f2b3e7d112909f9456266163bc0cb35fb2ef954dd5e",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "mouz-vs-100-thieves-m3-inferno",
+   "teams": [
+    "mouz",
+    "100-thieves"
+   ],
+   "map": "inferno",
+   "date": 1796280803,
+   "rank": 1,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "mouz-vs-100-thieves-m3-inferno.v2.cs2lib",
+     "size": 1442789,
+     "sha256": "afa67a198b7682b9c9d87257428fa4bd8f9aaa2af262f57afad422f38efe55b9",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "mouz-vs-100-thieves-m3-inferno.v2.cs2nades",
+     "size": 249361,
+     "sha256": "ef3c162a2c18d41ef5de14a365a92175841d130474229ebf21f9daf2c5790a16",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "mouz-vs-100-thieves-m3-inferno.v2.cs2stats",
+     "size": 781,
+     "sha256": "979ae96dc7ec3638ba8d53ac773a1846e7ebeddc94b4602951a718946f54d363",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "mouz-vs-100-thieves-m3-inferno.v2.cs2econ",
+     "size": 817,
+     "sha256": "93ef4a708e15428cebbdeb943af47f6e987e574bd7ac8a89a7eaeafda5fa436b",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "spirit-vs-nemiga-m1-cache",
+   "teams": [
+    "spirit",
+    "nemiga"
+   ],
+   "map": "cache",
+   "date": 1796278371,
+   "rank": 5,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "spirit-vs-nemiga-m1-cache.v2.cs2lib",
+     "size": 1492645,
+     "sha256": "33b0b5fdae319629f4c827fc46abeeb308c50ad8f95597a8dbcc7447af3561bc",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "spirit-vs-nemiga-m1-cache.v2.cs2nades",
+     "size": 261686,
+     "sha256": "50355ba426fefdd1d63330ae01d6393180c3c0ef19c796121c5c8d667916b666",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "spirit-vs-nemiga-m1-cache.v2.cs2stats",
+     "size": 821,
+     "sha256": "9bf424770e6222432c571fea6e388bafd78b11401b7fefbf788f590abe6c78ff",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "spirit-vs-nemiga-m1-cache.v2.cs2econ",
+     "size": 893,
+     "sha256": "3a97c3c612f6d0a21b221d361887b558398a558e418b8c5b3303ab4b430c453c",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "spirit-vs-nemiga-m2-nuke",
+   "teams": [
+    "spirit",
+    "nemiga"
+   ],
+   "map": "nuke",
+   "date": 1796278367,
+   "rank": 5,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "spirit-vs-nemiga-m2-nuke.v2.cs2lib",
+     "size": 2125556,
+     "sha256": "b565f86be73317138a2ebba8b4ce645f6900ae53acdeaf92cd2d35477d962a8b",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "spirit-vs-nemiga-m2-nuke.v2.cs2nades",
+     "size": 375832,
+     "sha256": "0208f0cd52bbee9a823c3b36ad75f35d5dbac61901ab6a7aecbb887f4b2e4e27",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "spirit-vs-nemiga-m2-nuke.v2.cs2stats",
+     "size": 972,
+     "sha256": "e21e58d47380b20493f450a0e3093bfd3043cdf2bcda91741b4d0965fbc20818",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "spirit-vs-nemiga-m2-nuke.v2.cs2econ",
+     "size": 1119,
+     "sha256": "d3dc5ac3fb3c9327ac3176fa773b232395b0a5227b75a5c4257511e79a670e3a",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
    "stem": "furia-vs-nip-m2-inferno",
    "teams": [
     "furia",
@@ -511,6 +1081,44 @@
    }
   },
   {
+   "stem": "aurora-vs-1win-m2-anubis",
+   "teams": [
+    "aurora",
+    "1win"
+   ],
+   "map": "anubis",
+   "date": 1796222177,
+   "rank": 4,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "aurora-vs-1win-m2-anubis.v2.cs2lib",
+     "size": 1883062,
+     "sha256": "9401f3268893945db582f2e873cde4a85540ce374601ed939ec1bb5f273d3f03",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "aurora-vs-1win-m2-anubis.v2.cs2nades",
+     "size": 328458,
+     "sha256": "234bd24ce5ad96429789783fb9c6a51d4df0099c4bd62f2b64a43616a25c9555",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "aurora-vs-1win-m2-anubis.v2.cs2stats",
+     "size": 864,
+     "sha256": "18d24d3f1c59d5b6fe3190c87ca5a20b6aac2a37b618e751ec2249ccf1f00ff3",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "aurora-vs-1win-m2-anubis.v2.cs2econ",
+     "size": 986,
+     "sha256": "d2df76b40bd9d521325fff8bfce74887d6a786a76be99946c8e6df8fb84e461d",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
    "stem": "furia-vs-nip-m1-ancient",
    "teams": [
     "furia",
@@ -544,6 +1152,44 @@
      "name": "furia-vs-nip-m1-ancient.v2.cs2econ",
      "size": 982,
      "sha256": "deaf04ba3e3f4043fbf886b96cc9edfa4a3afe2e17200ff64384e6e7dc56ff1b",
+     "rel": "library-4"
+    }
+   }
+  },
+  {
+   "stem": "aurora-vs-1win-m1-cache",
+   "teams": [
+    "aurora",
+    "1win"
+   ],
+   "map": "cache",
+   "date": 1796218903,
+   "rank": 4,
+   "event": "pgl-major-singapore-2026",
+   "cache_version": 2,
+   "files": {
+    "demo": {
+     "name": "aurora-vs-1win-m1-cache.v2.cs2lib",
+     "size": 3008731,
+     "sha256": "735c4e082a0c7645dff8c3343bb7f25932a813f474e8a67bb8ebfac3d4278ea2",
+     "rel": "library-4"
+    },
+    "nades": {
+     "name": "aurora-vs-1win-m1-cache.v2.cs2nades",
+     "size": 538438,
+     "sha256": "df9bb204a12147f6e633a46bf02c3bb41a8d21b726452e050ace2a4f8daab132",
+     "rel": "library-4"
+    },
+    "stats": {
+     "name": "aurora-vs-1win-m1-cache.v2.cs2stats",
+     "size": 1220,
+     "sha256": "1f257a4e26ae878c8e151c8df78b31f7dfea98b898bfc6403396c3b51fe41b1d",
+     "rel": "library-4"
+    },
+    "econ": {
+     "name": "aurora-vs-1win-m1-cache.v2.cs2econ",
+     "size": 1360,
+     "sha256": "2fcf8b6dcc52be32e71b88de1a203a9db80b561c794b5c33486145820e9b4eb9",
      "rel": "library-4"
     }
    }
